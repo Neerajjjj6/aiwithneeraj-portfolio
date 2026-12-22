@@ -345,6 +345,12 @@ a.thumb:hover img { transform: scale(1.05); }
 .reel-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.9rem; margin-top: clamp(1.75rem, 4vw, 2.5rem); }
 @media (max-width: 520px) { .reel-actions .btn { width: 100%; max-width: 360px; } }
 
+/* AI tools section: two reels side by side on desktop, stacked on mobile */
+.reel-pair { display: grid; gap: 3rem; grid-template-columns: 1fr; justify-items: center; }
+@media (min-width: 760px) { .reel-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem; } }
+.reel-item { display: flex; flex-direction: column; align-items: center; width: min(100%, 360px); }
+.reel-title { font-size: 1.75rem; margin-bottom: 1.2rem; text-align: center; }
+
 /* Contact */
 .contact { position: relative; overflow: hidden; background: radial-gradient(ellipse 70% 60% at 50% 100%, rgba(47, 107, 255, 0.3), transparent 70%), var(--bg); }
 .contact-panel {
